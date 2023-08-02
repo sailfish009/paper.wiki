@@ -32,7 +32,7 @@ for day in list_days:
     current_path = os.path.join(dir_path, "paper", day)
     if os.path.exists(current_path):
         with open(current_path, encoding='utf-8') as file:
-            lines = [(line.split(':'))[1].strip() for line in file if line[0].isdigit() == True]
+            lines = [(line.split('TITLE:'))[1].strip() for line in file if line[0].isdigit() == True]
 
         for line in lines:
             print(line)
